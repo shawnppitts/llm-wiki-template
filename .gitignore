@@ -1,0 +1,41 @@
+# Personal content — never commit
+raw/articles/*
+raw/notes/*
+raw/books/*
+raw/meetings/*
+raw/pdfs/*
+raw/assets/*
+outputs/*
+
+# Keep directory structure intact
+!raw/articles/.gitkeep
+!raw/notes/.gitkeep
+!raw/books/.gitkeep
+!raw/meetings/.gitkeep
+!raw/pdfs/.gitkeep
+!raw/assets/.gitkeep
+!outputs/.gitkeep
+
+# Optional: uncomment to keep your wiki content private as well.
+# By default the wiki is tracked so you can version-control your knowledge base.
+# If your fork is public, you almost certainly want these on.
+# wiki/entities/*
+# wiki/concepts/*
+# wiki/topics/*
+# wiki/syntheses/*
+# wiki/source-*.md
+# !wiki/entities/.gitkeep
+# !wiki/concepts/.gitkeep
+# !wiki/topics/.gitkeep
+# !wiki/syntheses/.gitkeep
+
+# OS / editor cruft
+.DS_Store
+.obsidian/
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Claude Code local settings
+.claude/settings.local.json
